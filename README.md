@@ -1,6 +1,6 @@
 # 🔐 Auditoria de Força Bruta com Medusa e Kali Linux
 
-Projeto prático do desafio da **DIO** — simulação de ataques de força bruta em **ambiente de laboratório isolado e autorizado**, usando **Kali Linux** como máquina de auditoria contra alvos propositalmente vulneráveis (**Metasploitable 2** e **DVWA**), com a ferramenta **Medusa**. Cobre três cenários — **FTP**, **formulário web (DVWA)** e **SMB (password spraying)** — e as respectivas medidas de mitigação.
+Projeto prático de auditoria de força bruta com **Kali Linux** e **Medusa** em ambiente de laboratório isolado (rede host-only), tendo **Metasploitable 2** e **DVWA** como alvos vulneráveis. O repositório documenta três cenários — **força bruta em FTP**, **força bruta em formulário web (DVWA)** e **password spraying em SMB com enumeração de usuários** — incluindo wordlists, scripts, validação dos acessos com `smbclient` e recomendações de mitigação. Projeto do desafio da **DIO**, com finalidade exclusivamente educacional e defensiva.
 
 > ⚠️ **Aviso ético e legal**
 > Todo o conteúdo deste repositório tem finalidade **exclusivamente educacional e defensiva**. Os testes foram executados **entre máquinas virtuais próprias, em rede isolada (host-only), sem acesso à internet ou a redes de terceiros**. Realizar ataques de força bruta contra sistemas, serviços ou contas sem **autorização formal** é crime (no Brasil, Lei nº 12.737/2012 — "Lei Carolina Dieckmann" — e Lei nº 14.155/2021). Use este material apenas em ambientes que você possui ou está autorizado a testar.
