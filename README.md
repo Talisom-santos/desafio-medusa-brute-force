@@ -243,6 +243,21 @@ smbclient //192.168.56.102/tmp -U msfadmin
 
 ---
 
+## 📸 Evidências de execução
+
+Capturas reais do laboratório executado (Kali `192.168.56.101` → Metasploitable `192.168.56.102`):
+
+| # | Etapa | Evidência |
+|---|-------|-----------|
+| 1 | Descoberta de hosts (`nmap -sn`) | ![Descoberta de hosts](images/01-nmap-descoberta-hosts.jpg) |
+| 2 | Varredura de serviços/versões (`nmap -sV`) | ![Serviços e versões](images/02-nmap-servicos-versoes.jpg) |
+| 3 | Wordlists de usuários e senhas | ![Wordlists](images/03-wordlists.jpg) |
+| 4 | **Força bruta FTP com Medusa — `msfadmin:msfadmin` [SUCCESS]** | ![Medusa FTP](images/04-medusa-ftp-success.jpg) |
+| 5 | **Password spraying SMB com Medusa — [SUCCESS]** | ![Medusa SMB](images/05-medusa-smb-spraying-success.jpg) |
+| 6 | Validação do acesso com `smbclient` | ![Validação smbclient](images/06-smbclient-validacao.jpg) |
+
+---
+
 ## 📊 Análise de resultados
 
 | Cenário | Serviço/Porta | Técnica | Credencial (exemplo) | Status |
