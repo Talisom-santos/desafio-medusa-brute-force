@@ -303,4 +303,14 @@ chmod +x scripts/*.sh
 
 ---
 
+## 🤝 Autoria e transparência
+
+Este projeto foi desenvolvido por **Talisom** como parte do bootcamp de Cibersegurança da **DIO**.
+
+Declaro, de forma transparente, que a **organização do repositório, a estruturação e a redação técnica da documentação contaram com o auxílio do Claude (assistente de IA da Anthropic)**, utilizado como ferramenta de apoio ao estudo e à escrita. Todo o conteúdo foi lido, compreendido e revisado por mim, e a execução prática em ambiente de laboratório é de minha responsabilidade.
+
+O uso de IA aqui seguiu um propósito **educacional**: acelerar a documentação e consolidar o aprendizado dos conceitos, e não substituir o entendimento do tema.
+
+---
+
 > Projeto desenvolvido para fins de estudo no bootcamp da **DIO**. Uso restrito a ambientes de laboratório autorizados.
