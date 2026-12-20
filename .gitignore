@@ -1,0 +1,6 @@
+# Logs de execucao gerados pelos scripts (contem evidencias brutas; adicione manualmente se quiser versionar)
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
